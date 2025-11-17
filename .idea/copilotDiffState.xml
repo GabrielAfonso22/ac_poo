@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="updatedContent" value="Projeto: Gerenciador de Eventos Universitários&#10;&#10;Descrição&#10;&#10;Este pequeno projeto Java modela eventos universitários (palestras, minicursos e seminários). O código-fonte está em `src/universidade/eventos/` e contém classes de domínio e uma classe `Main` com exemplos de uso.&#10;&#10;Estrutura principal (em src/):&#10;- universidade/eventos/&#10;  - Local.java&#10;  - Sala.java&#10;  - Auditorio.java&#10;  - Laboratorio.java&#10;  - PessoaResponsavel.java&#10;  - Instrutor.java&#10;  - Organizador.java&#10;  - Participante.java&#10;  - Evento.java&#10;  - Palestra.java&#10;  - Minicurso.java&#10;  - Seminario.java&#10;  - Main.java&#10;&#10;Pré-requisitos&#10;&#10;- Java JDK 11+ (javac e java no PATH). Para checar se o JDK está instalado, execute no PowerShell:&#10;&#10;```powershell&#10;javac -version&#10;java -version&#10;```&#10;&#10;Se `javac` não for encontrado, instale o JDK (por exemplo Temurin/Adoptium, OpenJDK ou Oracle JDK) e adicione `bin` ao PATH.&#10;&#10;Compilação e execução (PowerShell)&#10;&#10;1. Na raiz do projeto (onde está a pasta `src`), compile tudo e coloque as classes em `out`:&#10;&#10;```powershell&#10;New-Item -ItemType Directory -Path out -Force;&#10;javac -d out @(Get-ChildItem -Path src -Recurse -Filter *.java | ForEach-Object { $_.FullName })&#10;```&#10;&#10;2. Execute a aplicação:&#10;&#10;```powershell&#10;java -cp out universidade.eventos.Main&#10;```&#10;&#10;Script útil&#10;&#10;Você pode usar o `build_and_run.ps1` (fornecido) para compilar e executar automaticamente.&#10;&#10;Saída esperada (exemplo)&#10;&#10;Ao executar `Main`, verá descrições dos eventos e resultados de inscrições, por exemplo:&#10;&#10;Palestra: Introdução à IA - 2025-11-27 | Auditório Central (endereço: Av. Principal, 500, capacidade: 200) | cap=100 | inscritos=0 | Instrutor: Dra. Maria &lt;maria@uni.edu&gt;, área=IA&#10;&#10;Minicurso: Hands-on Java - 2025-12-07 | Laboratório - Lab de Computação (endereço: Rua 2, 50, capacidade: 20), computadores=15 | cap=20 | inscritos=3 | duracao=8h&#10;&#10;...&#10;&#10;Problema identificado durante a tentativa de compilação automática&#10;&#10;Ao tentar compilar neste ambiente, o comando `javac` não foi encontrado. Isso significa que o JDK não está instalado ou não está disponível no PATH nesta máquina. O código-fonte foi criado com sucesso; apenas a compilação local exige o JDK.&#10;&#10;Próximos passos (sugestões)&#10;&#10;- Instalar JDK e executar os comandos acima para compilar/rodar.&#10;- Posso adicionar testes JUnit para `Evento` e `EventService` (se desejar), ou implementar persistência em JSON.&#10;- Quer que eu gere um pequeno conjunto de testes JUnit agora?" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
